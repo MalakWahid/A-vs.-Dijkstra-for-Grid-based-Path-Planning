@@ -1,0 +1,9 @@
+Scenario,Algorithm,Reachable,Runtime_s,PathLength,ExpandedNodes
+Sparse obstacles,A*,1,0.0034375,41.69848481,236
+Sparse obstacles,Dijkstra,1,0.006691,41.69848481,858
+Dense random,A*,1,0.0014581,52.87005769,293
+Dense random,Dijkstra,1,0.0041446,52.87005769,933
+Wall with gap,A*,1,0.001873,38.627417,217
+Wall with gap,Dijkstra,1,0.0034547,38.627417,616
+Perfect maze,A*,1,0.0009502,180,240
+Perfect maze,Dijkstra,1,0.0007934,180,251
